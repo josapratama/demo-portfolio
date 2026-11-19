@@ -183,6 +183,22 @@
   "language": {
     "switch": "Ganti Bahasa"
   },
+  "brand": {
+    "tagline": "Konsultasi Profesional & Strategi Kreatif",
+    "about_title": "Tentang Kami & Visi",
+    "services_title": "Layanan Unggulan & Solusi"
+  },
+  "booking": {
+    "schedule_cta": "Jadwalkan Sesi Konsultasi",
+    "select_date": "Pilih Tanggal yang Tersedia",
+    "select_time": "Pilih Jam Konsultasi"
+  },
+  "blog": {
+    "latest_articles": "Artikel & Wawasan Terbaru"
+  },
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan"
+  },
   "common": {
     "loading": "Memuat...",
     "save": "Simpan",
@@ -342,22 +358,6 @@
     "ip": "IP",
     "device": "Perangkat",
     "last_active": "Terakhir Aktif"
-  },
-  "brand": {
-    "tagline": "Konsultasi Profesional & Strategi Kreatif",
-    "about_title": "Tentang Kami & Visi",
-    "services_title": "Layanan Unggulan & Solusi"
-  },
-  "booking": {
-    "schedule_cta": "Jadwalkan Sesi Konsultasi",
-    "select_date": "Pilih Tanggal yang Tersedia",
-    "select_time": "Pilih Jam Konsultasi"
-  },
-  "blog": {
-    "latest_articles": "Artikel & Wawasan Terbaru"
-  },
-  "faq": {
-    "title": "Pertanyaan yang Sering Diajukan"
   },
   "hero": {
     "greeting": "Halo, saya",

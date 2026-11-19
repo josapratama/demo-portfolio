@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import path from "path";
 
 /**
  * Dua variabel berbeda untuk dua keperluan berbeda:
@@ -17,8 +18,9 @@ const BACKEND_INTERNAL_URL = process.env.BACKEND_INTERNAL_URL;
 const nextConfig: NextConfig = {
   output: "standalone",
 
-  // ── Turbopack — alias canvas untuk pdfjs-dist ────────────────────────────
+  // ── Turbopack — alias canvas untuk pdfjs-dist & root directory ────────────
   turbopack: {
+    root: path.resolve(__dirname, "../../"),
     resolveAlias: {
       canvas: { browser: "./empty.js" },
     },

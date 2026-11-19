@@ -183,6 +183,22 @@
   "language": {
     "switch": "Switch Language"
   },
+  "brand": {
+    "tagline": "Professional Consultation & Creative Strategy",
+    "about_title": "About & Vision",
+    "services_title": "Premium Services & Solutions"
+  },
+  "booking": {
+    "schedule_cta": "Book a Consultation Session",
+    "select_date": "Select Available Date",
+    "select_time": "Select Time Slot"
+  },
+  "blog": {
+    "latest_articles": "Latest Insights & Thought Leadership"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
   "common": {
     "loading": "Loading...",
     "save": "Save",
@@ -342,22 +358,6 @@
     "ip": "IP",
     "device": "Device",
     "last_active": "Last Active"
-  },
-  "brand": {
-    "tagline": "Professional Consultation & Creative Strategy",
-    "about_title": "About & Vision",
-    "services_title": "Premium Services & Solutions"
-  },
-  "booking": {
-    "schedule_cta": "Book a Consultation Session",
-    "select_date": "Select Available Date",
-    "select_time": "Select Time Slot"
-  },
-  "blog": {
-    "latest_articles": "Latest Insights & Thought Leadership"
-  },
-  "faq": {
-    "title": "Frequently Asked Questions"
   },
   "hero": {
     "greeting": "Hello, I am",
