@@ -31,6 +31,44 @@ export default function RootLayout({
             `,
           }}
         />
+        {/* Structured Data: JSON-LD for Automated CV & Profile Extraction */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              "name": "Irma Iryani",
+              "jobTitle": "Lulusan S1 Pendidikan Kimia",
+              "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Universitas Sriwijaya",
+                "sameAs": "https://unsri.ac.id",
+              },
+              "url": "https://irma-iryani.josapratama.com/",
+              "email": "mailto:irmairyani698@gmail.com",
+              "telephone": "0887437204107",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Prabumulih",
+                "addressRegion": "Sumatera Selatan",
+                "addressCountry": "ID",
+              },
+              "knowsAbout": [
+                "Pendidikan Kimia",
+                "Microsoft Office",
+                "Analisis Data",
+                "Administrasi",
+                "Google Workspace",
+              ],
+              "sameAs": [
+                "https://facebook.com/Irma Iryani",
+                "https://instagram.com/ynii_ir2",
+                "https://tiktok.com/@lynne_29",
+              ],
+            }),
+          }}
+        />
       </head>
       <body>
         <ThemeLanguageProvider>{children}</ThemeLanguageProvider>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { MapPin, Mail, Phone, Download, ChevronDown } from "lucide-react";
+import { MapPin, Mail, Phone, Download, ChevronDown, Sparkles, ExternalLink } from "lucide-react";
 import { useThemeLanguage } from "@/context/ThemeLanguageContext";
 import { useMotion } from "@/lib/motion";
 import { useProfile } from "@/hooks/useProfile";
@@ -206,6 +206,26 @@ export default function Hero() {
                         </div>
                       </a>
                     ))}
+
+                    {/* ResumeCraft AI direct generator link */}
+                    <div className="mt-1 pt-1 border-t border-brown-light/15">
+                      <a
+                        href="https://resumecraft-ai.josapratama.com/?import=https://irma-iryani.josapratama.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => setIsCvOpen(false)}
+                        className="flex items-center gap-3 rounded-xl px-4 py-2.5 text-xs text-brown transition-colors hover:bg-cream-dark font-medium"
+                      >
+                        <Sparkles size={14} className="shrink-0 text-amber-600" />
+                        <div>
+                          <p className="font-bold text-text-main flex items-center gap-1">
+                            <span>Buat CV di ResumeCraft AI</span>
+                            <ExternalLink size={10} className="opacity-60" />
+                          </p>
+                          <p className="text-[10px] text-text-muted">Impor data otomatis ke CV Builder</p>
+                        </div>
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
