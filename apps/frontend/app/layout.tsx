@@ -3,9 +3,9 @@ import "./globals.css";
 import { ThemeLanguageProvider } from "@/context/ThemeLanguageContext";
 
 export const metadata: Metadata = {
-  title: "Irma Iryani - Portfolio",
+  title: "Demo Portfolio - Portfolio",
   description:
-    "Portfolio Irma Iryani - S1 Pendidikan Kimia Universitas Sriwijaya",
+    "Portfolio Demo Portfolio - S1 Teknik Informatika Universitas Demo Nusantara",
 };
 
 export default function RootLayout({
@@ -38,33 +38,33 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              "name": "Irma Iryani",
-              "jobTitle": "Lulusan S1 Pendidikan Kimia",
+              "name": "Demo Portfolio",
+              "jobTitle": "Lulusan S1 Teknik Informatika",
               "alumniOf": {
                 "@type": "CollegeOrUniversity",
-                "name": "Universitas Sriwijaya",
+                "name": "Universitas Demo Nusantara",
                 "sameAs": "https://unsri.ac.id",
               },
-              "url": "https://irma-iryani.josapratama.com/",
-              "email": "mailto:irmairyani698@gmail.com",
-              "telephone": "0887437204107",
+              "url": "https://demo-portfolio.josapratama.com/",
+              "email": "mailto:demo@example.com",
+              "telephone": "081234567890",
               "address": {
                 "@type": "PostalAddress",
-                "addressLocality": "Prabumulih",
+                "addressLocality": "Jakarta",
                 "addressRegion": "Sumatera Selatan",
                 "addressCountry": "ID",
               },
               "knowsAbout": [
-                "Pendidikan Kimia",
+                "Teknik Informatika",
                 "Microsoft Office",
                 "Analisis Data",
                 "Administrasi",
                 "Google Workspace",
               ],
               "sameAs": [
-                "https://facebook.com/Irma Iryani",
-                "https://instagram.com/ynii_ir2",
-                "https://tiktok.com/@lynne_29",
+                "https://facebook.com/Demo Portfolio",
+                "https://instagram.com/demo_portfolio",
+                "https://tiktok.com/@demoportfolio",
               ],
             }),
           }}

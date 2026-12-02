@@ -24,15 +24,15 @@ export default function Hero() {
 
   const c = {
     greeting: (profile?.greeting && profile.greeting[language]) || profile?.greeting?.en || profile?.greeting?.id || t("hero.greeting", "Halo, saya"),
-    title: (profile?.title && profile.title[language]) || profile?.title?.en || profile?.title?.id || t("hero.title", "Lulusan S1 Pendidikan Kimia"),
+    title: (profile?.title && profile.title[language]) || profile?.title?.en || profile?.title?.id || t("hero.title", "Lulusan S1 Teknik Informatika"),
     subtitle: (profile?.subtitle && profile.subtitle[language]) || profile?.subtitle?.en || profile?.subtitle?.id || (language === "en" ? "Analytical · Structured · Solution-Oriented" : (language === "ja" ? "分析的 · 構造化 · ソリューション志向" : "Analitis · Terstruktur · Berorientasi Solusi")),
-    description: (profile?.description && profile.description[language]) || profile?.description?.en || profile?.description?.id || t("hero.description", "Lulusan Universitas Sriwijaya dengan IPK 3,90."),
+    description: (profile?.description && profile.description[language]) || profile?.description?.en || profile?.description?.id || t("hero.description", "Lulusan Universitas Demo Nusantara dengan IPK 3,90."),
     cta: t("hero.cta_cv", "Unduh CV"),
     contact: t("hero.cta_contact", "Kontak Saya"),
   };
   const { slideUp, slideRight, slideLeft, scale } = useMotion();
 
-  const fullName = profile?.name?.trim() || "Irma Iryani";
+  const fullName = profile?.name?.trim() || "Demo Portfolio";
   const nameParts = fullName.split(" ");
   const firstName = nameParts[0];
   const restName = nameParts.slice(1).join(" ");
@@ -108,21 +108,21 @@ export default function Hero() {
             >
               <span className="flex items-center gap-1.5 rounded-full border border-brown-light/15 bg-cream-dark/60 px-3 py-1.5 text-xs text-text-muted">
                 <MapPin size={12} className="shrink-0 text-brown" />
-                {profile?.location || "Prabumulih, Sumatera Selatan"}
+                {profile?.location || "Jakarta, Indonesia"}
               </span>
               <a
-                href={`mailto:${profile?.email || "irmairyani698@gmail.com"}`}
+                href={`mailto:${profile?.email || "demo@example.com"}`}
                 className="flex items-center gap-1.5 rounded-full border border-brown-light/15 bg-cream-dark/60 px-3 py-1.5 text-xs text-text-muted transition-colors hover:text-brown"
               >
                 <Mail size={12} className="shrink-0 text-brown" />
-                {profile?.email || "irmairyani698@gmail.com"}
+                {profile?.email || "demo@example.com"}
               </a>
               <a
-                href={`tel:${profile?.phone || "0887437204107"}`}
+                href={`tel:${profile?.phone || "081234567890"}`}
                 className="flex items-center gap-1.5 rounded-full border border-brown-light/15 bg-cream-dark/60 px-3 py-1.5 text-xs text-text-muted transition-colors hover:text-brown"
               >
                 <Phone size={12} className="shrink-0 text-brown" />
-                {profile?.phone || "0887437204107"}
+                {profile?.phone || "081234567890"}
               </a>
             </motion.div>
 
@@ -210,7 +210,7 @@ export default function Hero() {
                     {/* ResumeCraft AI direct generator link */}
                     <div className="mt-1 pt-1 border-t border-brown-light/15">
                       <a
-                        href="https://resumecraft-ai.josapratama.com/?import=https://irma-iryani.josapratama.com/"
+                        href="https://resumecraft-ai.josapratama.com/?import=https://demo-portfolio.josapratama.com/"
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() => setIsCvOpen(false)}
@@ -290,7 +290,7 @@ export default function Hero() {
                 <p className="text-xs font-bold uppercase tracking-wide text-brown">
                   {profile?.degreeBadge || "S1 Kim. Pendidikan"}
                 </p>
-                <p className="text-xs text-text-muted">{profile?.universityBadge || "Universitas Sriwijaya"}</p>
+                <p className="text-xs text-text-muted">{profile?.universityBadge || "Universitas Demo Nusantara"}</p>
               </motion.div>
             </div>
           </motion.div>

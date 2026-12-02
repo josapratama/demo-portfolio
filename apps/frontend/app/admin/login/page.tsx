@@ -28,7 +28,7 @@ export default function AdminLoginPage() {
   const [ssoConfig, setSsoConfig] = useState({
     authhub_url: "https://auth.josapratama.com",
     client_id: "ah_client_irma_5a6b7c",
-    client_slug: "irma-iryani",
+    client_slug: "demo-portfolio",
   });
 
   // Jika sudah punya token, redirect ke /admin
@@ -115,7 +115,7 @@ export default function AdminLoginPage() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-[var(--color-text-main)]">
-              Admin Irma Iryani
+              Admin Demo Portfolio
             </h1>
             <p className="text-xs text-[var(--color-text-muted)] mt-1">
               Pusat Otentikasi Dashboard Portfolio
@@ -128,7 +128,7 @@ export default function AdminLoginPage() {
               <span>🌸</span>
               <span>AuthHub Dedicated SSO</span>
             </div>
-            Login menggunakan akun khusus <strong>Irma Iryani</strong> di AuthHub. Pendaftaran publik dinonaktifkan demi privasi dan keamanan data portfolio.
+            Login menggunakan akun khusus <strong>Demo Portfolio</strong> di AuthHub. Pendaftaran publik dinonaktifkan demi privasi dan keamanan data portfolio.
           </div>
 
           {/* Error alert */}
@@ -241,7 +241,7 @@ export default function AdminLoginPage() {
           {/* Footer note */}
           <div className="mt-6 pt-4 border-t border-[var(--color-brown-light)]/15 text-center">
             <p className="text-[11px] text-[var(--color-text-muted)]">
-              Portfolio Resmi Irma Iryani • Hak Akses Terbatas
+              Portfolio Resmi Demo Portfolio • Hak Akses Terbatas
             </p>
           </div>
         </div>

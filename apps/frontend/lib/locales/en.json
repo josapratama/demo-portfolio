@@ -361,15 +361,15 @@
   },
   "hero": {
     "greeting": "Hello, I am",
-    "title": "B.Ed in Chemistry Education",
-    "description": "Sriwijaya University graduate with 3.90 GPA.",
+    "title": "B.Ed in Computer Science",
+    "description": "Demo Nusantara University graduate with 3.90 GPA.",
     "cta_cv": "Download CV",
     "cta_contact": "Contact Me"
   },
   "about": {
     "section_tag": "About Me",
     "title": "Short Profile",
-    "bio": "I am a graduate of Chemistry Education at Sriwijaya University with a GPA of 3.90.",
+    "bio": "I am a graduate of Computer Science at Demo Nusantara University with a GPA of 3.90.",
     "gpa": "GPA",
     "university": "University",
     "major": "Major",
@@ -408,7 +408,7 @@
     "success": "Thank you! Your message has been sent, I will get back to you soon."
   },
   "footer": {
-    "crafted_by": "Crafted with passion by Irma Iryani © 2026",
+    "crafted_by": "Crafted with passion by Demo Portfolio © 2026",
     "back_to_top": "Back to top"
   }
 }

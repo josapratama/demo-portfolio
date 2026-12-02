@@ -16,7 +16,7 @@ function getText(val: any, lang = "id", fallback = ""): string {
 export async function GET(request: Request) {
   const backendBase =
     process.env.INTERNAL_API_URL?.trim().replace(/\/+$/, "") ||
-    "https://irma-backend.josapratama.com/api";
+    "https://demo-portfolio-backend.josapratama.com/api";
 
   const { searchParams } = new URL(request.url);
   const lang = searchParams.get("lang") || "id";
@@ -62,21 +62,21 @@ export async function GET(request: Request) {
         : [];
 
     // Construct standardized CV JSON Schema
-    const fullName = profileData?.name?.trim() || "Irma Iryani";
-    const title = getText(profileData?.title, lang, "Lulusan S1 Pendidikan Kimia");
+    const fullName = profileData?.name?.trim() || "Demo Portfolio";
+    const title = getText(profileData?.title, lang, "Lulusan S1 Teknik Informatika");
     const summary = getText(
       profileData?.description,
       lang,
-      "Lulusan Universitas Sriwijaya dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional."
+      "Lulusan Universitas Demo Nusantara dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional."
     );
 
     const personalInfo = {
       fullName,
-      email: profileData?.email || "irmairyani698@gmail.com",
-      phone: profileData?.phone || "0887437204107",
-      location: profileData?.location || "Prabumulih, Sumatera Selatan",
+      email: profileData?.email || "demo@example.com",
+      phone: profileData?.phone || "081234567890",
+      location: profileData?.location || "Jakarta, Indonesia",
       professionalSummary: summary,
-      website: "https://irma-iryani.josapratama.com/",
+      website: "https://demo-portfolio.josapratama.com/",
       socialLinks: (profileData?.socialLinks || []).map((s: any) => ({
         platform: s.name,
         url: s.url,
@@ -97,9 +97,9 @@ export async function GET(request: Request) {
     }));
 
     const educations = (educationsData || []).map((edu: any) => ({
-      degree: getText(edu.degree, lang, "S1 Pendidikan Kimia"),
-      field: getText(edu.field, lang, "Pendidikan Kimia"),
-      school: getText(edu.institution, lang, "Universitas Sriwijaya (UNSRI)"),
+      degree: getText(edu.degree, lang, "S1 Teknik Informatika"),
+      field: getText(edu.field, lang, "Teknik Informatika"),
+      school: getText(edu.institution, lang, "Universitas Demo Nusantara (UDN)"),
       location: getText(edu.location, lang, "Indralaya, Sumatera Selatan"),
       graduationDate: edu.endYear ? String(edu.endYear) : "2026",
       description: `IPK ${edu.gpa || "3,90"} / 4,00. Predikat Kelulusan: Dengan Pujian (Cumlaude).`,
@@ -151,16 +151,16 @@ export async function GET(request: Request) {
       {
         category: "Sorotan Akademik & Prestasi",
         title: "Wisudawan Berprestasi (Cumlaude)",
-        subtitle: "Universitas Sriwijaya (UNSRI)",
+        subtitle: "Universitas Demo Nusantara (UDN)",
         date: "2026",
-        description: "Menyelesaikan studi sarjana S1 Pendidikan Kimia dengan Indeks Prestasi Kumulatif 3,90 dalam kurun waktu tepat waktu.",
+        description: "Menyelesaikan studi sarjana S1 Teknik Informatika dengan Indeks Prestasi Kumulatif 3,90 dalam kurun waktu tepat waktu.",
       },
     ];
 
     const cvPayload = {
       success: true,
       suggestedTitle: `CV ${fullName} - ${title}`,
-      source: "https://irma-iryani.josapratama.com/",
+      source: "https://demo-portfolio.josapratama.com/",
       exportedAt: new Date().toISOString(),
       personalInfo,
       workExperiences,

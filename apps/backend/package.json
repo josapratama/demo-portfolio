@@ -1,7 +1,7 @@
 {
   "name": "irma-portfolio-backend",
   "version": "1.0.0",
-  "description": "Backend API for Irma Iryani portfolio — Hono + MongoDB",
+  "description": "Backend API for Demo Portfolio portfolio — Hono + MongoDB",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",

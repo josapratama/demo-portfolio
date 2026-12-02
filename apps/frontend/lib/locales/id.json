@@ -361,15 +361,15 @@
   },
   "hero": {
     "greeting": "Halo, saya",
-    "title": "Lulusan S1 Pendidikan Kimia",
-    "description": "Lulusan Universitas Sriwijaya dengan IPK 3,90.",
+    "title": "Lulusan S1 Teknik Informatika",
+    "description": "Lulusan Universitas Demo Nusantara dengan IPK 3,90.",
     "cta_cv": "Unduh CV",
     "cta_contact": "Kontak Saya"
   },
   "about": {
     "section_tag": "Tentang Saya",
     "title": "Profil Singkat",
-    "bio": "Saya merupakan lulusan S1 Pendidikan Kimia Universitas Sriwijaya dengan IPK 3,90.",
+    "bio": "Saya merupakan lulusan S1 Teknik Informatika Universitas Demo Nusantara dengan IPK 3,90.",
     "gpa": "IPK",
     "university": "Universitas",
     "major": "Jurusan",
@@ -408,7 +408,7 @@
     "success": "Terima kasih! Pesan Anda sudah terkirim, saya akan segera membalas."
   },
   "footer": {
-    "crafted_by": "Dibuat dengan rasa bangga oleh Irma Iryani © 2026",
+    "crafted_by": "Dibuat dengan rasa bangga oleh Demo Portfolio © 2026",
     "back_to_top": "Kembali ke atas"
   }
 }

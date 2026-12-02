@@ -119,7 +119,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
               type="text"
               value={form.name || ""}
               onChange={(e) => setForm({ ...form, name: e.target.value })}
-              placeholder="Irma Iryani"
+              placeholder="Demo Portfolio"
               className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-bold text-sm"
             />
           </div>
@@ -180,7 +180,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
                 type="text"
                 value={form.universityBadge || ""}
                 onChange={(e) => setForm({ ...form, universityBadge: e.target.value })}
-                placeholder="Universitas Sriwijaya"
+                placeholder="Universitas Demo Nusantara"
                 className="w-full px-3 py-2 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-medium"
               />
             </div>
@@ -202,7 +202,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
               type="email"
               value={form.email || ""}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
-              placeholder="irmairyani698@gmail.com"
+              placeholder="demo@example.com"
               className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-medium"
             />
           </div>
@@ -215,7 +215,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
               type="text"
               value={form.phone || ""}
               onChange={(e) => setForm({ ...form, phone: e.target.value })}
-              placeholder="0887437204107"
+              placeholder="081234567890"
               className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-medium"
             />
           </div>
@@ -228,7 +228,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
               type="text"
               value={form.location || ""}
               onChange={(e) => setForm({ ...form, location: e.target.value })}
-              placeholder="Prabumulih, Sumatera Selatan"
+              placeholder="Jakarta, Indonesia"
               className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-medium"
             />
           </div>
@@ -280,7 +280,7 @@ export default function ProfileTab({ profile, onSave, isLoading }: ProfileTabPro
               type="text"
               value={form.title?.[lang] || ""}
               onChange={(e) => handleTextChange("title", e.target.value)}
-              placeholder={lang === "id" ? "Lulusan S1 Pendidikan Kimia" : lang === "en" ? "Chemistry Education Graduate" : "化学教育学士"}
+              placeholder={lang === "id" ? "Lulusan S1 Teknik Informatika" : lang === "en" ? "Computer Science Graduate" : "情報工学学士"}
               className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--color-brown-light)]/30 bg-[var(--color-cream-dark)]/20 outline-none focus:border-[var(--color-brown)] font-medium"
             />
           </div>

@@ -16,7 +16,7 @@ echo "=================================================="
 
 # ── 1. Konfigurasi Nginx (HTTP dulu) ─────────────────────
 echo "⚙️  [1/3] Konfigurasi Nginx..."
-cat > /etc/nginx/sites-available/irma-backend << EOF
+cat > /etc/nginx/sites-available/demo-portfolio-backend << EOF
 server {
     listen 80;
     server_name $SUBDOMAIN;
@@ -46,7 +46,7 @@ server {
 EOF
 
 # Aktifkan site
-ln -sf /etc/nginx/sites-available/irma-backend /etc/nginx/sites-enabled/
+ln -sf /etc/nginx/sites-available/demo-portfolio-backend /etc/nginx/sites-enabled/
 rm -f /etc/nginx/sites-enabled/default 2>/dev/null || true
 
 # Test dan reload Nginx

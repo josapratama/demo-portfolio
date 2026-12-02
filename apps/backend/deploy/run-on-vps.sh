@@ -1,14 +1,14 @@
 #!/bin/bash
 # One-shot script — dijalankan langsung di VPS
-# curl -fsSL https://raw.githubusercontent.com/josapratama/irma-backend/main/deploy/run-on-vps.sh | bash
+# curl -fsSL https://raw.githubusercontent.com/josapratama/demo-portfolio-backend/main/deploy/run-on-vps.sh | bash
 
 set -e
 cd /root
 
 echo "📥 Downloading setup scripts..."
-curl -fsSL https://raw.githubusercontent.com/josapratama/irma-backend/main/deploy/setup-vps.sh -o setup-vps.sh
-curl -fsSL https://raw.githubusercontent.com/josapratama/irma-backend/main/deploy/deploy-backend.sh -o deploy-backend.sh
-curl -fsSL https://raw.githubusercontent.com/josapratama/irma-backend/main/deploy/update.sh -o update.sh
+curl -fsSL https://raw.githubusercontent.com/josapratama/demo-portfolio-backend/main/deploy/setup-vps.sh -o setup-vps.sh
+curl -fsSL https://raw.githubusercontent.com/josapratama/demo-portfolio-backend/main/deploy/deploy-backend.sh -o deploy-backend.sh
+curl -fsSL https://raw.githubusercontent.com/josapratama/demo-portfolio-backend/main/deploy/update.sh -o update.sh
 chmod +x *.sh
 
 echo "🚀 Running setup-vps.sh..."

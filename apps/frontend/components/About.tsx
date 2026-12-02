@@ -13,7 +13,7 @@ export default function About() {
   const c = {
     sectionTag: (profile?.aboutTag && profile.aboutTag[language]) || profile?.aboutTag?.en || profile?.aboutTag?.id || t("about.section_tag", "Tentang Saya"),
     title: (profile?.aboutTitle && profile.aboutTitle[language]) || profile?.aboutTitle?.en || profile?.aboutTitle?.id || t("about.title", "Profil Singkat"),
-    bio: (profile?.aboutBio && profile.aboutBio[language]) || profile?.aboutBio?.en || profile?.aboutBio?.id || t("about.bio", "Saya merupakan lulusan S1 Pendidikan Kimia Universitas Sriwijaya dengan IPK 3,90."),
+    bio: (profile?.aboutBio && profile.aboutBio[language]) || profile?.aboutBio?.en || profile?.aboutBio?.id || t("about.bio", "Saya merupakan lulusan S1 Teknik Informatika Universitas Demo Nusantara dengan IPK 3,90."),
     highlights: (profile?.aboutHighlights && profile.aboutHighlights.length > 0)
       ? profile.aboutHighlights.map((h) => ({
           label: (h.label && h.label[language]) || h.label?.en || h.label?.id || "",
@@ -21,8 +21,8 @@ export default function About() {
         }))
       : [
           { label: t("about.gpa", "IPK"), value: "3,90" },
-          { label: t("about.university", "Universitas"), value: "UNSRI" },
-          { label: t("about.major", "Jurusan"), value: "Pend. Kimia" },
+          { label: t("about.university", "Universitas"), value: "UDN" },
+          { label: t("about.major", "Jurusan"), value: "Informatika" },
           { label: t("about.batch", "Angkatan"), value: "2022" },
         ],
     traits: (profile?.aboutTraits && profile.aboutTraits.length > 0)

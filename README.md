@@ -1,4 +1,4 @@
-# 🩺 Irma Iryani Platform (Monorepo)
+# 🩺 Demo Portfolio Platform (Monorepo)
 
 A full-stack healthcare and professional portfolio platform built with **Next.js 14**, **Tailwind CSS**, **Hono**, and **MongoDB**.
 
@@ -7,7 +7,7 @@ A full-stack healthcare and professional portfolio platform built with **Next.js
 ## 🏗️ Monorepo Architecture
 
 ```
-irma-iryani/
+demo-portfolio/
 ├── apps/
 │   ├── backend/              # Hono + MongoDB REST API backend
 │   └── frontend/             # Next.js 14 App Router + Tailwind CSS frontend

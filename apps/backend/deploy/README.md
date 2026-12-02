@@ -22,18 +22,18 @@
 SSH ke VPS lalu jalankan:
 
 ```bash
-cd /var/www/irma-backend
+cd /var/www/demo-portfolio-backend
 git pull origin main
 npm install
 npm run build
-pm2 restart irma-backend
+pm2 restart demo-portfolio-backend
 pm2 save
 ```
 
 Atau pakai script:
 
 ```bash
-bash /var/www/irma-backend/deploy/update.sh
+bash /var/www/demo-portfolio-backend/deploy/update.sh
 ```
 
 ---
@@ -76,19 +76,19 @@ systemctl start mongod && systemctl enable mongod
 
 ```bash
 cd /var/www
-git clone https://github.com/josapratama/irma-backend.git irma-backend
-cd irma-backend
+git clone https://github.com/josapratama/demo-portfolio-backend.git demo-portfolio-backend
+cd demo-portfolio-backend
 npm install
 npm run build
 
 # Buat .env
 JWT=$(node -e "console.log(require('crypto').randomBytes(64).toString('hex'))")
-cat > /var/www/irma-backend/.env << EOF
+cat > /var/www/demo-portfolio-backend/.env << EOF
 PORT=3001
 MONGODB_URI=mongodb://127.0.0.1:27017/irma_portfolio
 JWT_SECRET=$JWT
 JWT_EXPIRES_IN=7d
-FRONTEND_URL=https://irma-iryani.vercel.app
+FRONTEND_URL=https://demo-portfolio.vercel.app
 NODE_ENV=production
 SMTP_HOST=
 SMTP_PORT=587
@@ -102,9 +102,9 @@ EOF
 ### 5. Start dengan PM2
 
 ```bash
-mkdir -p /var/log/irma-backend
-cat > /var/www/irma-backend/ecosystem.config.js << 'PM2EOF'
-module.exports = { apps: [{ name: 'irma-backend', script: 'dist/index.js', cwd: '/var/www/irma-backend', autorestart: true, env_file: '/var/www/irma-backend/.env', env: { NODE_ENV: 'production' }, error_file: '/var/log/irma-backend/error.log', out_file: '/var/log/irma-backend/out.log', time: true }] }
+mkdir -p /var/log/demo-portfolio-backend
+cat > /var/www/demo-portfolio-backend/ecosystem.config.js << 'PM2EOF'
+module.exports = { apps: [{ name: 'demo-portfolio-backend', script: 'dist/index.js', cwd: '/var/www/demo-portfolio-backend', autorestart: true, env_file: '/var/www/demo-portfolio-backend/.env', env: { NODE_ENV: 'production' }, error_file: '/var/log/demo-portfolio-backend/error.log', out_file: '/var/log/demo-portfolio-backend/out.log', time: true }] }
 PM2EOF
 pm2 start ecosystem.config.js
 pm2 startup systemd -u root --hp /root
@@ -115,7 +115,7 @@ pm2 save
 
 ```bash
 # Nginx config
-cat > /etc/nginx/sites-available/irma-backend << 'NGEOF'
+cat > /etc/nginx/sites-available/demo-portfolio-backend << 'NGEOF'
 server {
     listen 80;
     server_name irma.josapratama.com;
@@ -127,7 +127,7 @@ server {
     }
 }
 NGEOF
-ln -sf /etc/nginx/sites-available/irma-backend /etc/nginx/sites-enabled/
+ln -sf /etc/nginx/sites-available/demo-portfolio-backend /etc/nginx/sites-enabled/
 nginx -t && systemctl reload nginx
 
 # SSL
@@ -151,7 +151,7 @@ curl -X POST https://irma.josapratama.com/api/auth/setup \
 
 ```bash
 pm2 list                 # Status proses
-pm2 logs irma-backend    # Lihat logs realtime
+pm2 logs demo-portfolio-backend    # Lihat logs realtime
 systemctl status mongod  # Status MongoDB
 systemctl status nginx   # Status Nginx
 curl https://irma.josapratama.com/health  # Test API
@@ -162,10 +162,10 @@ curl https://irma.josapratama.com/health  # Test API
 ## Lokasi file penting
 
 ```
-/var/www/irma-backend/          # Kode backend
-/var/www/irma-backend/.env      # Environment variables (JANGAN commit)
-/etc/nginx/sites-available/irma-backend  # Nginx config
-/var/log/irma-backend/          # Log files PM2
+/var/www/demo-portfolio-backend/          # Kode backend
+/var/www/demo-portfolio-backend/.env      # Environment variables (JANGAN commit)
+/etc/nginx/sites-available/demo-portfolio-backend  # Nginx config
+/var/log/demo-portfolio-backend/          # Log files PM2
 ```
 
 ---

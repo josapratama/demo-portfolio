@@ -67,7 +67,7 @@ function CallbackHandler() {
               Memverifikasi Akun AuthHub...
             </h2>
             <p className="text-xs text-[var(--color-text-muted)] leading-relaxed">
-              Menghubungkan ke AuthHub SSO dan memverifikasi akun Irma Iryani.
+              Menghubungkan ke AuthHub SSO dan memverifikasi akun Demo Portfolio.
             </p>
           </div>
         ) : error ? (

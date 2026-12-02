@@ -7,13 +7,13 @@
 
 set -e
 
-APP_DIR="/var/www/irma-backend"
-REPO_URL="https://github.com/josapratama/irma-backend.git"
+APP_DIR="/var/www/demo-portfolio-backend"
+REPO_URL="https://github.com/josapratama/demo-portfolio-backend.git"
 SUBDOMAIN="irma.josapratama.com"
 
 echo ""
 echo "=================================================="
-echo "  🚀 Deploy irma-backend"
+echo "  🚀 Deploy demo-portfolio-backend"
 echo "=================================================="
 
 # ── 1. Clone atau pull repository ─────────────────────────
@@ -54,7 +54,7 @@ SMTP_USER=
 SMTP_PASS=
 SMTP_FROM=
 SMTP_TO=
-FRONTEND_URL=https://irma-iryani.vercel.app
+FRONTEND_URL=https://demo-portfolio.vercel.app
 NODE_ENV=production
 EOF
   echo "  → .env dibuat. JWT_SECRET sudah di-generate otomatis."
@@ -76,9 +76,9 @@ cd "$APP_DIR/backend"
 cat > "$APP_DIR/backend/ecosystem.config.js" << 'EOF'
 module.exports = {
   apps: [{
-    name: 'irma-backend',
+    name: 'demo-portfolio-backend',
     script: 'dist/index.js',
-    cwd: '/var/www/irma-backend/backend',
+    cwd: '/var/www/demo-portfolio-backend/backend',
     instances: 1,
     autorestart: true,
     watch: false,
@@ -86,18 +86,18 @@ module.exports = {
     env: {
       NODE_ENV: 'production',
     },
-    error_file: '/var/log/irma-backend/error.log',
-    out_file: '/var/log/irma-backend/out.log',
+    error_file: '/var/log/demo-portfolio-backend/error.log',
+    out_file: '/var/log/demo-portfolio-backend/out.log',
     time: true,
   }]
 }
 EOF
 
-mkdir -p /var/log/irma-backend
+mkdir -p /var/log/demo-portfolio-backend
 
 # Stop jika sudah berjalan
-pm2 stop irma-backend 2>/dev/null || true
-pm2 delete irma-backend 2>/dev/null || true
+pm2 stop demo-portfolio-backend 2>/dev/null || true
+pm2 delete demo-portfolio-backend 2>/dev/null || true
 
 # Start
 pm2 start "$APP_DIR/backend/ecosystem.config.js"

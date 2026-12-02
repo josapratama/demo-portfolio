@@ -35,18 +35,18 @@ export default function Footer() {
             {language === "id" ? (
               <>
                 Dibuat dengan{" "}
-                <Heart size={12} className="fill-brown text-brown" /> oleh Irma
-                Iryani © 2026
+                <Heart size={12} className="fill-brown text-brown" /> oleh Demo
+                Portfolio © 2026
               </>
             ) : language === "ja" ? (
               <>
-                <Heart size={12} className="fill-brown text-brown" /> イルマ・イリヤニによって作成されました © 2026
+                <Heart size={12} className="fill-brown text-brown" /> デモ・ポートフォリオによって作成されました © 2026
               </>
             ) : (
               <>
                 Crafted with{" "}
-                <Heart size={12} className="fill-brown text-brown" /> by Irma
-                Iryani © 2026
+                <Heart size={12} className="fill-brown text-brown" /> by Demo
+                Portfolio © 2026
               </>
             )}
           </motion.p>

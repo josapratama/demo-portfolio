@@ -93,7 +93,7 @@ export default function Navbar() {
           onClick={() => scrollTo("hero")}
           className="shrink-0 cursor-pointer font-bold tracking-tight text-brown transition-opacity hover:opacity-80 text-sm sm:text-base"
         >
-          {profile?.name || "Irma Iryani"}
+          {profile?.name || "Demo Portfolio"}
           <span className="font-normal text-text-muted">.</span>
         </button>
 

@@ -18,8 +18,8 @@ export default function Education() {
 
   const defaultItems = [
     {
-      degree: language === "en" ? "Bachelor of Chemistry Education" : (language === "ja" ? "化学教育学士" : "S1 Pendidikan Kimia"),
-      university: language === "en" ? "Sriwijaya University" : (language === "ja" ? "スリウィジャヤ大学" : "Universitas Sriwijaya"),
+      degree: language === "en" ? "Bachelor of Computer Science" : (language === "ja" ? "情報工学学士" : "S1 Teknik Informatika"),
+      university: language === "en" ? "Demo Nusantara University" : (language === "ja" ? "デモヌサンタラ大学" : "Universitas Demo Nusantara"),
       period: language === "en" ? "August 2022 – May 2026" : (language === "ja" ? "2022年8月〜2026年5月" : "Agustus 2022 – Mei 2026"),
       gpa: "3,90",
       description: "",

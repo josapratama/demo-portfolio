@@ -15,7 +15,7 @@ authRouter.get("/authhub/config", (c) => {
   return successResponse(c, {
     authhub_url: ENV.AUTHHUB_URL,
     client_id: ENV.AUTHHUB_CLIENT_ID,
-    client_slug: "irma-iryani",
+    client_slug: "demo-portfolio",
   });
 });
 
@@ -54,13 +54,13 @@ authRouter.post("/authhub/callback", async (c) => {
     const isAdmin = user.appRole === "admin";
     const isIrma =
       user.username === "irma" ||
-      user.username === "irmairyani" ||
+      user.username === "demoportfolio" ||
       user.email?.toLowerCase().includes("irma");
 
     if (!isSuper && !isAdmin && !isIrma) {
       return errorResponse(
         c,
-        "Akses ditolak: Akun Anda tidak memiliki izin akses Administrator ke Portfolio Irma Iryani.",
+        "Akses ditolak: Akun Anda tidak memiliki izin akses Administrator ke Portfolio Demo Portfolio.",
         403
       );
     }
@@ -82,7 +82,7 @@ authRouter.post("/authhub/callback", async (c) => {
 
     return successResponse(
       c,
-      { token, email: admin.email, name: user.name || "Irma Iryani" },
+      { token, email: admin.email, name: user.name || "Demo Portfolio" },
       "Login AuthHub SSO berhasil"
     );
   } catch (err: any) {

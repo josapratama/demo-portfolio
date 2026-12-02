@@ -12,12 +12,12 @@ const allowedOrigins = [
   ...rawOrigins,
   "http://localhost:3000",
   "http://127.0.0.1:3000",
-  "https://irma-iryani.josapratama.com",
+  "https://demo-portfolio.josapratama.com",
 ];
 
 export const corsMiddleware = cors({
   origin: (incomingOrigin) => {
-    if (!incomingOrigin) return "https://irma-iryani.josapratama.com";
+    if (!incomingOrigin) return "https://demo-portfolio.josapratama.com";
     const cleanOrigin = incomingOrigin.trim().replace(/\/+$/, "");
 
     if (

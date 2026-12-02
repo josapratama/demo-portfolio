@@ -57,7 +57,7 @@ export async function sendContactEmail(data: {
 
   // Auto-reply ke pengirim
   await transporter.sendMail({
-    from: `"Irma Iryani" <${ENV.SMTP_FROM}>`,
+    from: `"Demo Portfolio" <${ENV.SMTP_FROM}>`,
     to: data.email,
     subject: `Re: ${data.subject}`,
     html: `
@@ -75,7 +75,7 @@ export async function sendContactEmail(data: {
         </div>
         <p style="color: #333; line-height: 1.6;">
           Salam,<br/>
-          <strong>Irma Iryani</strong>
+          <strong>Demo Portfolio</strong>
         </p>
       </div>
     `,

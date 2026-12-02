@@ -117,7 +117,7 @@ export default function Contact() {
     const body = encodeURIComponent(
       `Nama: ${form.name}\nEmail: ${form.email}\n\n${form.message}`,
     );
-    const mailToTarget = profile?.email || "irmairyani698@gmail.com";
+    const mailToTarget = profile?.email || "demo@example.com";
     window.open(
       `mailto:${mailToTarget}?subject=${subject}&body=${body}`,
     );
@@ -128,19 +128,19 @@ export default function Contact() {
     {
       icon: <Mail size={18} />,
       label: "Email",
-      value: profile?.email || "irmairyani698@gmail.com",
-      href: `mailto:${profile?.email || "irmairyani698@gmail.com"}`,
+      value: profile?.email || "demo@example.com",
+      href: `mailto:${profile?.email || "demo@example.com"}`,
     },
     {
       icon: <Phone size={18} />,
       label: "Telepon",
-      value: profile?.phone || "0887437204107",
-      href: `tel:${profile?.phone || "0887437204107"}`,
+      value: profile?.phone || "081234567890",
+      href: `tel:${profile?.phone || "081234567890"}`,
     },
     {
       icon: <MapPin size={18} />,
       label: "Lokasi",
-      value: profile?.location || "Prabumulih, Sumatera Selatan",
+      value: profile?.location || "Jakarta, Indonesia",
       href: null,
     },
   ];
@@ -288,10 +288,10 @@ export default function Contact() {
                 <span>
                   {c.errorMsg}{" "}
                   <a
-                    href="mailto:irmairyani698@gmail.com"
+                    href="mailto:demo@example.com"
                     className="underline font-medium"
                   >
-                    irmairyani698@gmail.com
+                    demo@example.com
                   </a>
                 </span>
               </motion.div>

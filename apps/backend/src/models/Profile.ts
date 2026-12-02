@@ -45,7 +45,7 @@ const bilingualSubSchema = {
 
 const ProfileSchema = new Schema<IProfile>(
   {
-    name: { type: String, default: "Irma Iryani" },
+    name: { type: String, default: "Demo Portfolio" },
     greeting: {
       type: bilingualSubSchema,
       default: { id: "Halo, saya", en: "Hello, I'm", ja: "こんにちは、" },
@@ -53,9 +53,9 @@ const ProfileSchema = new Schema<IProfile>(
     title: {
       type: bilingualSubSchema,
       default: {
-        id: "Lulusan S1 Pendidikan Kimia",
-        en: "Chemistry Education Graduate",
-        ja: "化学教育学士",
+        id: "Lulusan S1 Teknik Informatika",
+        en: "Computer Science Graduate",
+        ja: "情報工学学士",
       },
     },
     subtitle: {
@@ -69,18 +69,18 @@ const ProfileSchema = new Schema<IProfile>(
     description: {
       type: bilingualSubSchema,
       default: {
-        id: "Lulusan Universitas Sriwijaya dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional.",
-        en: "Graduate of Sriwijaya University with GPA 3.90. Accustomed to structured work, meticulous in data processing, and committed to professionally developing competencies.",
-        ja: "スリウィジャヤ大学卒業、GPA 3.90。構造化された作業に慣れ、几帳面なデータ処理を行い、専門的に能力を開発することに取り組んでいます。",
+        id: "Lulusan Universitas Demo Nusantara dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional.",
+        en: "Graduate of Demo Nusantara University with GPA 3.90. Accustomed to structured work, meticulous in data processing, and committed to professionally developing competencies.",
+        ja: "デモヌサンタラ大学卒業、GPA 3.90。構造化された作業に慣れ、几帳面なデータ処理を行い、専門的に能力を開発することに取り組んでいます。",
       },
     },
-    location: { type: String, default: "Prabumulih, Sumatera Selatan" },
-    email: { type: String, default: "irmairyani698@gmail.com" },
-    phone: { type: String, default: "0887437204107" },
+    location: { type: String, default: "Jakarta, Indonesia" },
+    email: { type: String, default: "demo@example.com" },
+    phone: { type: String, default: "081234567890" },
     photoUrl: { type: String, default: "/profile.jpg" },
     gpa: { type: String, default: "3,90" },
     degreeBadge: { type: String, default: "S1 Kim. Pendidikan" },
-    universityBadge: { type: String, default: "Universitas Sriwijaya" },
+    universityBadge: { type: String, default: "Universitas Demo Nusantara" },
     cvItems: [
       {
         _id: false,
@@ -108,9 +108,9 @@ const ProfileSchema = new Schema<IProfile>(
     aboutBio: {
       type: bilingualSubSchema,
       default: {
-        id: "Saya merupakan lulusan S1 Pendidikan Kimia Universitas Sriwijaya dengan IPK 3,90. Memiliki ketertarikan tinggi pada analisis data, administrasi profesional, dan pengembangan sistem kerja yang efisien.",
-        en: "I am a Bachelor of Chemistry Education graduate from Sriwijaya University with a GPA of 3.90. Highly interested in data analysis, professional administration, and developing efficient work systems.",
-        ja: "私はスリウィジャヤ大学化学教育学士の卒業生で、GPAは3.90です。データ分析、専門的な管理、効率的な作業システムの開発に強い関心を持っています。",
+        id: "Saya merupakan lulusan S1 Teknik Informatika Universitas Demo Nusantara dengan IPK 3,90. Memiliki ketertarikan tinggi pada analisis data, administrasi profesional, dan pengembangan sistem kerja yang efisien.",
+        en: "I am a Bachelor of Computer Science Graduate from Demo Nusantara University with a GPA of 3.90. Highly interested in data analysis, professional administration, and developing efficient work systems.",
+        ja: "私はデモヌサンタラ大学情報工学学士の卒業生で、GPAは3.90です。データ分析、専門的な管理、効率的な作業システムの開発に強い関心を持っています。",
       },
     },
     aboutHighlights: [
@@ -139,8 +139,8 @@ const ProfileSchema = new Schema<IProfile>(
     footerText: {
       type: bilingualSubSchema,
       default: {
-        id: "Dibuat dengan cinta oleh Irma Iryani",
-        en: "Crafted with care by Irma Iryani",
+        id: "Dibuat dengan cinta oleh Demo Portfolio",
+        en: "Crafted with care by Demo Portfolio",
         ja: "イルマ・イリヤニによって作成されました",
       },
     },

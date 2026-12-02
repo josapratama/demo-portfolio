@@ -1,7 +1,7 @@
 {
-  "name": "irma-iryani-monorepo",
+  "name": "demo-portfolio-monorepo",
   "version": "1.0.0",
-  "description": "Irma Iryani Web & API Platform (Monorepo)",
+  "description": "Demo Portfolio Web & API Platform (Monorepo)",
   "private": true,
   "workspaces": [
     "apps/*"

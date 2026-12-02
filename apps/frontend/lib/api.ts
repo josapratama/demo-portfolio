@@ -9,18 +9,18 @@ export function getBaseUrl(): string {
   if (typeof window !== "undefined") {
     const host = window.location.hostname;
     if (host.endsWith("josapratama.com")) {
-      return "https://irma-backend.josapratama.com/api";
+      return "https://demo-portfolio-backend.josapratama.com/api";
     }
     if (host.endsWith("josapratama.cloud")) {
-      return "https://irma-backend.josapratama.cloud/api";
+      return "https://demo-portfolio-backend.josapratama.cloud/api";
     }
     if (host !== "localhost" && host !== "127.0.0.1") {
-      return `${window.location.protocol}//irma-backend.${host}/api`;
+      return `${window.location.protocol}//demo-portfolio-backend.${host}/api`;
     }
   }
 
   // 3. Fallback
-  return "https://irma-backend.josapratama.com/api";
+  return "https://demo-portfolio-backend.josapratama.com/api";
 }
 
 /**

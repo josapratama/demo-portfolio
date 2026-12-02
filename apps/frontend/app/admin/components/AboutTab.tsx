@@ -388,7 +388,7 @@ export default function AboutTab({ profile, onSave, isLoading }: AboutTabProps) 
             type="text"
             value={form.footerText?.[lang] || ""}
             onChange={(e) => handleTextChange("footerText", e.target.value)}
-            placeholder="Contoh: Irma Iryani. Hak Cipta Dilindungi Undang-Undang."
+            placeholder="Contoh: Demo Portfolio. Hak Cipta Dilindungi Undang-Undang."
             className="w-full px-3 py-2 rounded-xl bg-[var(--color-bg-primary)] border border-[var(--color-brown-light)]/30 focus:border-[var(--color-brown)] outline-none text-xs"
           />
         </div>

@@ -120,7 +120,7 @@ const certificates = [
       id: "Panitia Media Partner – Webinar Beasiswa Unggulan",
       en: "Media Partner Committee – Outstanding Scholarship Webinar",
     },
-    issuer: "HMK FKIP Universitas Sriwijaya",
+    issuer: "HMK FKIP Universitas Demo Nusantara",
     date: "17 Juni 2023",
     category: "Organization",
     images: ["/certificates/cert-webinar-beasiswa.png"],
@@ -131,7 +131,7 @@ const certificates = [
       id: "Panitia – Aruvena Education Class (AEC)",
       en: "Committee – Aruvena Education Class (AEC)",
     },
-    issuer: "Himpunan Mahasiswa Kimia UNSRI",
+    issuer: "Himpunan Mahasiswa Kimia UDN",
     date: "11 November 2023",
     category: "Organization",
     images: ["/certificates/cert-aec.png", "/certificates/cert-aec-2.png"],
@@ -142,7 +142,7 @@ const certificates = [
       id: "Panitia Humas – BIRUNI (Bincang Asik Bareng Alumni)",
       en: "Public Relations Committee – BIRUNI Alumni Event",
     },
-    issuer: "Himpunan Mahasiswa Kimia UNSRI",
+    issuer: "Himpunan Mahasiswa Kimia UDN",
     date: "13 Juli 2023",
     category: "Organization",
     images: ["/certificates/cert-biruni.png"],
@@ -153,7 +153,7 @@ const certificates = [
       id: "Panitia – Dies Natalis HMK ke-38",
       en: "Committee – HMK 38th Anniversary",
     },
-    issuer: "Himpunan Mahasiswa Kimia UNSRI",
+    issuer: "Himpunan Mahasiswa Kimia UDN",
     date: "05 Mei 2024",
     category: "Organization",
     images: ["/certificates/cert-dies-natalis.png"],
@@ -322,8 +322,8 @@ const experiencesData = [
   {
     type: "internship",
     title: {
-      id: "Mahasiswa Praktik PLP Pendidikan Kimia",
-      en: "PLP Chemistry Education Student Practice",
+      id: "Mahasiswa Praktik PLP Teknik Informatika",
+      en: "PLP Computer Science Student Practice",
     },
     org: "SMA Negeri 1 Indralaya Utara",
     period: "Oktober 2025 – November 2025",
@@ -479,15 +479,15 @@ const experiencesData = [
       {
         src: "/experiences/exp-hmk-members.png",
         caption: {
-          id: "Foto Bersama Anggota HMK UNSRI",
-          en: "Group Photo with HMK UNSRI Members",
+          id: "Foto Bersama Anggota HMK UDN",
+          en: "Group Photo with HMK UDN Members",
         },
       },
       {
         src: "/experiences/exp-hmk-members-2.png",
         caption: {
-          id: "Dokumentasi Kegiatan HMK UNSRI",
-          en: "HMK UNSRI Activity Documentation",
+          id: "Dokumentasi Kegiatan HMK UDN",
+          en: "HMK UDN Activity Documentation",
         },
       },
     ],
@@ -495,16 +495,16 @@ const experiencesData = [
 ];
 
 const profileData = {
-  name: "Irma Iryani",
+  name: "Demo Portfolio",
   photoUrl: "/profile.jpg",
   gpa: "3,90",
   degreeBadge: "S1 Kim. Pendidikan",
-  universityBadge: "Universitas Sriwijaya",
+  universityBadge: "Universitas Demo Nusantara",
   greeting: { id: "Halo, saya", en: "Hello, I'm", ja: "こんにちは、" },
   title: {
-    id: "Lulusan S1 Pendidikan Kimia",
-    en: "Chemistry Education Graduate",
-    ja: "化学教育学士",
+    id: "Lulusan S1 Teknik Informatika",
+    en: "Computer Science Graduate",
+    ja: "情報工学学士",
   },
   subtitle: {
     id: "Analitis · Terstruktur · Berorientasi Solusi",
@@ -512,13 +512,13 @@ const profileData = {
     ja: "分析的 · 構造化 · ソリューション志向",
   },
   description: {
-    id: "Lulusan Universitas Sriwijaya dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional.",
-    en: "Graduate of Sriwijaya University with GPA 3.90. Accustomed to structured work, meticulous in data processing, and committed to professionally developing competencies.",
-    ja: "スリウィジャヤ大学卒業、GPA 3.90。構造化された作業に慣れ、几帳面なデータ処理を行い、専門的に能力を開発することに取り組んでいます。",
+    id: "Lulusan Universitas Demo Nusantara dengan IPK 3,90. Terbiasa bekerja terstruktur, teliti mengolah data, dan berkomitmen mengembangkan kompetensi secara profesional.",
+    en: "Graduate of Demo Nusantara University with GPA 3.90. Accustomed to structured work, meticulous in data processing, and committed to professionally developing competencies.",
+    ja: "デモヌサンタラ大学卒業、GPA 3.90。構造化された作業に慣れ、几帳面なデータ処理を行い、専門的に能力を開発することに取り組んでいます。",
   },
-  location: "Prabumulih, Sumatera Selatan",
-  email: "irmairyani698@gmail.com",
-  phone: "0887437204107",
+  location: "Jakarta, Indonesia",
+  email: "demo@example.com",
+  phone: "081234567890",
   cvItems: [
     {
       label: "CV Asisten Statistisi",
@@ -539,31 +539,31 @@ const profileData = {
   socialLinks: [
     {
       name: "Facebook",
-      url: "https://facebook.com/Irma Iryani",
-      label: "Facebook Irma Iryani",
+      url: "https://facebook.com/Demo Portfolio",
+      label: "Facebook Demo Portfolio",
     },
     {
       name: "Instagram",
-      url: "https://instagram.com/ynii_ir2",
-      label: "Instagram @ynii_ir2",
+      url: "https://instagram.com/demo_portfolio",
+      label: "Instagram @demo_portfolio",
     },
     {
       name: "TikTok",
-      url: "https://tiktok.com/@lynne_29",
-      label: "TikTok @lynne_29",
+      url: "https://tiktok.com/@demoportfolio",
+      label: "TikTok @demoportfolio",
     },
   ],
   aboutTag: { id: "Tentang Saya", en: "About Me", ja: "私について" },
   aboutTitle: { id: "Profil Singkat", en: "Brief Profile", ja: "簡単なプロフィール" },
   aboutBio: {
-    id: "Saya merupakan lulusan S1 Pendidikan Kimia Universitas Sriwijaya dengan IPK 3,90. Memiliki ketertarikan tinggi pada analisis data, administrasi profesional, dan pengembangan sistem kerja yang efisien.",
-    en: "I am a Bachelor of Chemistry Education graduate from Sriwijaya University with a GPA of 3.90. Highly interested in data analysis, professional administration, and developing efficient work systems.",
-    ja: "私はスリウィジャヤ大学化学教育学士の卒業生で、GPAは3.90です。データ分析、専門的な管理、効率的な作業システムの開発に強い関心を持っています。",
+    id: "Saya merupakan lulusan S1 Teknik Informatika Universitas Demo Nusantara dengan IPK 3,90. Memiliki ketertarikan tinggi pada analisis data, administrasi profesional, dan pengembangan sistem kerja yang efisien.",
+    en: "I am a Bachelor of Computer Science Graduate from Demo Nusantara University with a GPA of 3.90. Highly interested in data analysis, professional administration, and developing efficient work systems.",
+    ja: "私はデモヌサンタラ大学情報工学学士の卒業生で、GPAは3.90です。データ分析、専門的な管理、効率的な作業システムの開発に強い関心を持っています。",
   },
   aboutHighlights: [
     { label: { id: "IPK", en: "GPA", ja: "GPA" }, value: "3,90" },
-    { label: { id: "Universitas", en: "University", ja: "大学" }, value: "UNSRI" },
-    { label: { id: "Jurusan", en: "Major", ja: "専攻" }, value: "Pend. Kimia" },
+    { label: { id: "Universitas", en: "University", ja: "大学" }, value: "UDN" },
+    { label: { id: "Jurusan", en: "Major", ja: "専攻" }, value: "Informatika" },
     { label: { id: "Angkatan", en: "Batch", ja: "入学年" }, value: "2022" },
   ],
   aboutTraits: [
@@ -580,8 +580,8 @@ const profileData = {
     ja: "仕事の機会、コラボレーション、またはカジュアルな会話を歓迎します。",
   },
   footerText: {
-    id: "Dibuat dengan cinta oleh Irma Iryani",
-    en: "Crafted with care by Irma Iryani",
+    id: "Dibuat dengan cinta oleh Demo Portfolio",
+    en: "Crafted with care by Demo Portfolio",
     ja: "イルマ・イリヤニによって作成されました",
   },
 };
@@ -589,14 +589,14 @@ const profileData = {
 const educationsData = [
   {
     degree: {
-      id: "S1 Pendidikan Kimia",
-      en: "Bachelor of Chemistry Education",
-      ja: "化学教育学士",
+      id: "S1 Teknik Informatika",
+      en: "Bachelor of Computer Science",
+      ja: "情報工学学士",
     },
     university: {
-      id: "Universitas Sriwijaya",
-      en: "Sriwijaya University",
-      ja: "スリウィジャヤ大学",
+      id: "Universitas Demo Nusantara",
+      en: "Demo Nusantara University",
+      ja: "デモヌサンタラ大学",
     },
     period: {
       id: "Agustus 2022 – Mei 2026",
@@ -689,7 +689,7 @@ async function seed() {
   // Buat default admin jika belum ada
   const adminsToEnsure = [
     {
-      email: (process.env.ADMIN_EMAIL || "admin@irmairyani.com").toLowerCase(),
+      email: (process.env.ADMIN_EMAIL || "admin@demoportfolio.com").toLowerCase(),
       password: process.env.ADMIN_PASSWORD || "Admin123!",
     },
     {

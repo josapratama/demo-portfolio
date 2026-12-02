@@ -13,14 +13,14 @@ export const educationsRouter = createRouter();
 const defaultEducationData = [
   {
     degree: {
-      id: "S1 Pendidikan Kimia",
-      en: "Bachelor of Chemistry Education",
-      ja: "化学教育学士",
+      id: "S1 Teknik Informatika",
+      en: "Bachelor of Computer Science",
+      ja: "情報工学学士",
     },
     university: {
-      id: "Universitas Sriwijaya",
-      en: "Sriwijaya University",
-      ja: "スリウィジャヤ大学",
+      id: "Universitas Demo Nusantara",
+      en: "Demo Nusantara University",
+      ja: "デモヌサンタラ大学",
     },
     period: {
       id: "Agustus 2022 – Mei 2026",

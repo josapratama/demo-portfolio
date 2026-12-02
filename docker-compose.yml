@@ -18,7 +18,7 @@ services:
     build:
       context: ./apps/backend
       dockerfile: Dockerfile
-    container_name: irma-backend
+    container_name: demo-portfolio-backend
     restart: unless-stopped
     ports:
       - "3006:3000"

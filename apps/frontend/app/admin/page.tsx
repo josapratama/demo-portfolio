@@ -641,7 +641,7 @@ export default function AdminDashboardPage() {
             <div className="min-w-0">
               <div className="flex items-center gap-1.5">
                 <h1 className="font-extrabold text-xs sm:text-base tracking-tight leading-none text-[var(--color-text-main)] truncate">
-                  Irma Iryani
+                  Demo Portfolio
                 </h1>
                 <span className="text-[9px] sm:text-[10px] font-mono uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-[var(--color-brown)]/15 text-[var(--color-brown)] shrink-0">
                   Admin
@@ -2911,7 +2911,7 @@ function EmptyStateCard({
           </button>
         </div>
         <p className="text-[11px] text-[var(--color-text-muted)] mb-2 leading-relaxed">
-          Buka menu <strong>Terminal</strong> pada container <strong>irma-backend</strong> di Mini VPS Panel, lalu ketik perintah berikut:
+          Buka menu <strong>Terminal</strong> pada container <strong>demo-portfolio-backend</strong> di Mini VPS Panel, lalu ketik perintah berikut:
         </p>
         <div className="font-mono text-xs bg-black/80 text-emerald-400 p-2.5 rounded-xl flex items-center justify-between select-all">
           <span>node dist/seed.js</span>
